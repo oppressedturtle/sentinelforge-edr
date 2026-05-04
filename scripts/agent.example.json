@@ -1,0 +1,21 @@
+{
+  "tenant_id": "tenant-demo",
+  "agent_id": "auto-generated",
+  "server_url": "https://TENANT-IP:8443",
+  "enrollment_token": "CHANGE_ME",
+  "heartbeat_interval_seconds": 30,
+  "telemetry_interval_seconds": 10,
+  "watched_paths": [
+    "C:\\Users",
+    "C:\\ProgramData",
+    "C:\\Windows\\Temp"
+  ],
+  "log_level": "info",
+  "enable_process_monitoring": true,
+  "enable_file_monitoring": true,
+  "enable_network_monitoring": true,
+  "enable_response_actions": true,
+  "enable_real_isolation": false,
+  "max_telemetry_batch_size": 250,
+  "service_poll_interval_seconds": 20
+}

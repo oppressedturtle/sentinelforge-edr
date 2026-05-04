@@ -1,0 +1,23 @@
+services:
+  server:
+    build:
+      context: ./server
+    container_name: sentinelforge-server
+    env_file:
+      - .env
+    ports:
+      - "8443:8443"
+    volumes:
+      - sentinelforge-db:/app/database
+
+  dashboard:
+    build:
+      context: ./dashboard
+    container_name: sentinelforge-dashboard
+    ports:
+      - "5173:80"
+    depends_on:
+      - server
+
+volumes:
+  sentinelforge-db:

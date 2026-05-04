@@ -1,0 +1,25 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Node
+node_modules/
+dashboard/dist/
+
+# Go/build output
+dist/
+*.exe
+
+# Local databases and secrets
+.env
+server/database/*.db
+server/database/*.db-*
+*.log
