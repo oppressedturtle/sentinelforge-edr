@@ -40,11 +40,7 @@ flowchart LR
 
 ## Screenshots
 
-Add screenshots after running the project locally:
 
-- `docs/screenshots/agents.png`
-- `docs/screenshots/alerts.png`
-- `docs/screenshots/agent-details.png`
 
 ## Project Structure
 
